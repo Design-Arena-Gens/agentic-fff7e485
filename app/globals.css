@@ -1,0 +1,20 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body { padding: 0; margin: 0; height: 100%; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; color: #0e1e15; background: #eafff4; }
+
+.page { display: grid; grid-template-rows: 1fr auto; min-height: 100svh; }
+.hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); }
+
+.content { position: relative; z-index: 2; padding: clamp(1rem, 2vw + 1rem, 2rem); max-width: 860px; margin: 0 auto; text-align: center; }
+.content h1 { margin: 0 0 0.5rem; font-size: clamp(1.8rem, 1.2rem + 2.8vw, 3rem); line-height: 1.1; letter-spacing: -0.01em; }
+.content p { margin: 0 auto; max-width: 56ch; font-size: clamp(1rem, 0.9rem + 0.4vw, 1.15rem); opacity: 0.9; }
+
+.scene { position: relative; height: min(72vh, 720px); width: min(100%, 1200px); margin: clamp(0.5rem, 1vw, 1rem) auto clamp(1rem, 2vw, 2rem); border-radius: 16px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.15); outline: 1px solid rgba(0,0,0,0.05); background: linear-gradient(180deg, #9be2ff, #dffff0); }
+.canvas { width: 100%; height: 100%; display: block; }
+
+.footer { padding: 1rem; text-align: center; color: #2b5a45; }
+.footer span { background: #e3f7ee; padding: 0.4rem 0.7rem; border-radius: 999px; border: 1px solid #cdeedd; }
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas { animation: none !important; }
+}
